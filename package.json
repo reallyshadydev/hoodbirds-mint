@@ -1,0 +1,35 @@
+{
+  "name": "hoodbirds-mint-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Production HoodBirds public mint site. Users connect a wallet; the server never holds keys.",
+  "scripts": {
+    "dev": "tsx server/dev.ts",
+    "dev:api": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "tsc -b && vite build",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.2",
+    "dotenv": "^16.6.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "viem": "^2.55.2",
+    "wagmi": "^2.19.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "tsx": "^4.20.5",
+    "typescript": "~5.9.2",
+    "vite": "^8.1.1"
+  }
+}
